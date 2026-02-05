@@ -2,7 +2,7 @@ const express = require('express');
 const app = express();
 const PORT = 3000;
 const postsRouter = require('./routes/posts.routes');
-app.get('/', (req, res) => {
+app.get('/api/v1/posts', (req, res) => {
   res.send('Welcome to the Blogify API');
 });
 app.use('/posts', postsRouter);
