@@ -5,7 +5,7 @@ const postsRouter = require('./routes/posts.routes');
 app.get('/api/v1/posts', (req, res) => {
   res.send('Welcome to the Blogify API');
 });
-app.use('/posts', postsRouter);
+app.use('/api/v1/posts', postsRouter);
 app.listen(PORT, () => {
   console.log(`Server is running on http://localhost:${PORT}`);
 });
