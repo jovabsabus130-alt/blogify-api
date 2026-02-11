@@ -1,7 +1,23 @@
-async function getPostById(req, res) {
-    const postId = req.params.postId;
-    res.json({ "message": "Fetching data for post with ID: " + postId });
-}
+function getAllPosts(req, res)  {
+  res.status(200).json({
+    success: true,
+    data: {
+      message: "All posts fetched successfully"
+    }
+  });
+};
+function getPostById (req, res){
+  const postId = req.params.id;
+
+  res.status(200).json({
+    success: true,
+    data: {
+      postId: postId
+    }
+  });
+};
+
 module.exports = {
-    getPostById
+  getAllPosts,
+  getPostById
 };
